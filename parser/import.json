@@ -123,6 +123,10 @@
 		{
 			"slug": "gmbhg",
 			"abbr": "gmbhg"
+		},
+		{
+			"slug": "beurkg",
+			"abbr": "beurkg"
 		}
 	],
 	"override": [],

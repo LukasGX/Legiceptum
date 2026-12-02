@@ -1,0 +1,11 @@
+{
+    "id": "beurkg",
+    "abbr": "BeurkG",
+    "name": "Beurkundungsgesetz",
+    "desc": "Regelt die Form und das Verfahren der notariellen Beurkundung und Beglaubigung von Willenserklärungen, Verträgen und anderen Urkunden.",
+    "scope": "bund",
+    "field": "Zivilrecht",
+    "icon": "file-signature",
+    "updated": "",
+    "prefix": "§"
+}

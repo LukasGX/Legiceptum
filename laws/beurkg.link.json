@@ -1,0 +1,1525 @@
+{
+    "version": 1,
+    "book": "beurkg",
+    "links": [
+        {
+            "source": "beurkg-00001",
+            "element_path": [
+                1,
+                "elements",
+                0
+            ],
+            "references": [
+                {
+                    "text": "§ 5 Abs. 2",
+                    "start": 172,
+                    "end": 182,
+                    "target": {
+                        "book": "beurkg",
+                        "law": "beurkg-00005"
+                    },
+                    "fragment": {
+                        "paragraph": "2"
+                    }
+                }
+            ]
+        },
+        {
+            "source": "beurkg-00003",
+            "element_path": [
+                0,
+                "elements",
+                1,
+                "elements",
+                7,
+                "elements",
+                0
+            ],
+            "references": [
+                {
+                    "text": "§ 15 des Aktiengesetzes",
+                    "start": 163,
+                    "end": 186,
+                    "target": {
+                        "book": "aktg",
+                        "law": "aktg-00015"
+                    },
+                    "fragment": null
+                }
+            ]
+        },
+        {
+            "source": "beurkg-00012",
+            "element_path": [
+                0,
+                "elements",
+                0
+            ],
+            "references": [
+                {
+                    "text": "§ 21",
+                    "start": 467,
+                    "end": 471,
+                    "target": {
+                        "book": "beurkg",
+                        "law": "beurkg-00021"
+                    },
+                    "fragment": null
+                }
+            ]
+        },
+        {
+            "source": "beurkg-00013",
+            "element_path": [
+                1,
+                "elements",
+                0
+            ],
+            "references": [
+                {
+                    "text": "§ 18",
+                    "start": 245,
+                    "end": 249,
+                    "target": {
+                        "book": "beurkg",
+                        "law": "beurkg-00018"
+                    },
+                    "fragment": null
+                }
+            ]
+        },
+        {
+            "source": "beurkg-13c",
+            "element_path": [
+                2,
+                "elements",
+                0
+            ],
+            "references": [
+                {
+                    "text": "§ 17",
+                    "start": 321,
+                    "end": 325,
+                    "target": {
+                        "book": "beurkg",
+                        "law": "beurkg-00017"
+                    },
+                    "fragment": null
+                }
+            ]
+        },
+        {
+            "source": "beurkg-00014",
+            "element_path": [
+                1,
+                "elements",
+                0
+            ],
+            "references": [
+                {
+                    "text": "§ 17",
+                    "start": 144,
+                    "end": 148,
+                    "target": {
+                        "book": "beurkg",
+                        "law": "beurkg-00017"
+                    },
+                    "fragment": null
+                }
+            ]
+        },
+        {
+            "source": "beurkg-00015",
+            "element_path": [
+                0
+            ],
+            "references": [
+                {
+                    "text": "§ 13 Abs. 1",
+                    "start": 188,
+                    "end": 199,
+                    "target": {
+                        "book": "beurkg",
+                        "law": "beurkg-00013"
+                    },
+                    "fragment": {
+                        "paragraph": "1"
+                    }
+                }
+            ]
+        },
+        {
+            "source": "beurkg-00016",
+            "element_path": [
+                2,
+                "elements",
+                0
+            ],
+            "references": [
+                {
+                    "text": "§ 189 Absatz 2 des Gerichtsverfassungsgesetzes",
+                    "start": 201,
+                    "end": 247,
+                    "target": {
+                        "book": "gvg",
+                        "law": "gvg-00189"
+                    },
+                    "fragment": {
+                        "paragraph": "2"
+                    }
+                }
+            ]
+        },
+        {
+            "source": "beurkg-16b",
+            "element_path": [
+                0,
+                "elements",
+                0
+            ],
+            "references": [
+                {
+                    "text": "§ 13b",
+                    "start": 244,
+                    "end": 249,
+                    "target": {
+                        "book": "beurkg",
+                        "law": "beurkg-13b"
+                    },
+                    "fragment": null
+                }
+            ]
+        },
+        {
+            "source": "beurkg-16c",
+            "element_path": [
+                0,
+                "elements",
+                1,
+                "elements",
+                0,
+                "elements",
+                0
+            ],
+            "references": [
+                {
+                    "text": "§ 18",
+                    "start": 47,
+                    "end": 51,
+                    "target": {
+                        "book": "beurkg",
+                        "law": "beurkg-00018"
+                    },
+                    "fragment": null
+                },
+                {
+                    "text": "§ 12",
+                    "start": 86,
+                    "end": 90,
+                    "target": {
+                        "book": "beurkg",
+                        "law": "beurkg-00012"
+                    },
+                    "fragment": null
+                },
+                {
+                    "text": "§ 78 Absatz 5 des Aufenthaltsgesetzes",
+                    "start": 124,
+                    "end": 161,
+                    "target": {
+                        "book": "aufenthg",
+                        "law": "aufenthg-00078"
+                    },
+                    "fragment": {
+                        "paragraph": "5"
+                    }
+                }
+            ]
+        },
+        {
+            "source": "beurkg-16e",
+            "element_path": [
+                0,
+                "elements",
+                0
+            ],
+            "references": [
+                {
+                    "text": "§ 16b",
+                    "start": 228,
+                    "end": 233,
+                    "target": {
+                        "book": "beurkg",
+                        "law": "beurkg-16b"
+                    },
+                    "fragment": null
+                },
+                {
+                    "text": "§ 8",
+                    "start": 329,
+                    "end": 332,
+                    "target": {
+                        "book": "beurkg",
+                        "law": "beurkg-00008"
+                    },
+                    "fragment": null
+                }
+            ]
+        },
+        {
+            "source": "beurkg-00023",
+            "element_path": [
+                0
+            ],
+            "references": [
+                {
+                    "text": "§ 22 Abs. 1",
+                    "start": 32,
+                    "end": 43,
+                    "target": {
+                        "book": "beurkg",
+                        "law": "beurkg-00022"
+                    },
+                    "fragment": {
+                        "paragraph": "1"
+                    }
+                }
+            ]
+        },
+        {
+            "source": "beurkg-00024",
+            "element_path": [
+                2,
+                "elements",
+                0
+            ],
+            "references": [
+                {
+                    "text": "§ 22",
+                    "start": 22,
+                    "end": 26,
+                    "target": {
+                        "book": "beurkg",
+                        "law": "beurkg-00022"
+                    },
+                    "fragment": null
+                }
+            ]
+        },
+        {
+            "source": "beurkg-00025",
+            "element_path": [
+                0
+            ],
+            "references": [
+                {
+                    "text": "§ 22",
+                    "start": 232,
+                    "end": 236,
+                    "target": {
+                        "book": "beurkg",
+                        "law": "beurkg-00022"
+                    },
+                    "fragment": null
+                }
+            ]
+        },
+        {
+            "source": "beurkg-00026",
+            "element_path": [
+                1,
+                "elements",
+                1,
+                "elements",
+                5,
+                "elements",
+                0
+            ],
+            "references": [
+                {
+                    "text": "§ 5 Abs. 2",
+                    "start": 81,
+                    "end": 91,
+                    "target": {
+                        "book": "beurkg",
+                        "law": "beurkg-00005"
+                    },
+                    "fragment": {
+                        "paragraph": "2"
+                    }
+                }
+            ]
+        },
+        {
+            "source": "beurkg-00027",
+            "element_path": [
+                0
+            ],
+            "references": [
+                {
+                    "text": "§ 24 Abs. 2",
+                    "start": 28,
+                    "end": 39,
+                    "target": {
+                        "book": "beurkg",
+                        "law": "beurkg-00024"
+                    },
+                    "fragment": {
+                        "paragraph": "2"
+                    }
+                },
+                {
+                    "text": "§ 26 Abs. 1 Nr. 2",
+                    "start": 41,
+                    "end": 58,
+                    "target": {
+                        "book": "beurkg",
+                        "law": "beurkg-00026"
+                    },
+                    "fragment": {
+                        "paragraph": "1",
+                        "numbers": [
+                            "2"
+                        ]
+                    }
+                }
+            ]
+        },
+        {
+            "source": "beurkg-00030",
+            "element_path": [
+                0
+            ],
+            "references": [
+                {
+                    "text": "§ 17",
+                    "start": 523,
+                    "end": 527,
+                    "target": {
+                        "book": "beurkg",
+                        "law": "beurkg-00017"
+                    },
+                    "fragment": null
+                }
+            ]
+        },
+        {
+            "source": "beurkg-00034",
+            "element_path": [
+                3,
+                "elements",
+                0
+            ],
+            "references": [
+                {
+                    "text": "§ 56",
+                    "start": 62,
+                    "end": 66,
+                    "target": {
+                        "book": "beurkg",
+                        "law": "beurkg-00056"
+                    },
+                    "fragment": null
+                }
+            ]
+        },
+        {
+            "source": "beurkg-34a",
+            "element_path": [
+                1,
+                "elements",
+                0
+            ],
+            "references": [
+                {
+                    "text": "§ 2256 Absatz 1 des Bürgerlichen Gesetzbuchs",
+                    "start": 83,
+                    "end": 127,
+                    "target": {
+                        "book": "bgb",
+                        "law": "bgb-02256"
+                    },
+                    "fragment": {
+                        "paragraph": "1"
+                    }
+                }
+            ]
+        },
+        {
+            "source": "beurkg-00036",
+            "element_path": [
+                0,
+                "elements",
+                0
+            ],
+            "references": [
+                {
+                    "text": "§ 39",
+                    "start": 157,
+                    "end": 161,
+                    "target": {
+                        "book": "beurkg",
+                        "law": "beurkg-00039"
+                    },
+                    "fragment": null
+                }
+            ]
+        },
+        {
+            "source": "beurkg-00037",
+            "element_path": [
+                2,
+                "elements",
+                0
+            ],
+            "references": [
+                {
+                    "text": "§ 13 Absatz 3",
+                    "start": 0,
+                    "end": 13,
+                    "target": {
+                        "book": "beurkg",
+                        "law": "beurkg-00013"
+                    },
+                    "fragment": {
+                        "paragraph": "3"
+                    }
+                },
+                {
+                    "text": "§ 13a Absatz 2 und 4",
+                    "start": 86,
+                    "end": 106,
+                    "target": {
+                        "book": "beurkg",
+                        "law": "beurkg-13a"
+                    },
+                    "fragment": {
+                        "paragraph": "2"
+                    }
+                }
+            ]
+        },
+        {
+            "source": "beurkg-39a",
+            "element_path": [
+                0,
+                "elements",
+                0
+            ],
+            "references": [
+                {
+                    "text": "§ 39",
+                    "start": 51,
+                    "end": 55,
+                    "target": {
+                        "book": "beurkg",
+                        "law": "beurkg-00039"
+                    },
+                    "fragment": null
+                },
+                {
+                    "text": "§ 13a Absatz 4 Satz 1 und 2",
+                    "start": 344,
+                    "end": 371,
+                    "target": {
+                        "book": "beurkg",
+                        "law": "beurkg-13a"
+                    },
+                    "fragment": {
+                        "paragraph": "4",
+                        "sentences": [
+                            "1",
+                            "2"
+                        ]
+                    }
+                }
+            ]
+        },
+        {
+            "source": "beurkg-00040",
+            "element_path": [
+                3,
+                "elements",
+                0
+            ],
+            "references": [
+                {
+                    "text": "§ 10 Absatz 1, 2 und 3 Satz 1",
+                    "start": 0,
+                    "end": 29,
+                    "target": {
+                        "book": "beurkg",
+                        "law": "beurkg-00010"
+                    },
+                    "fragment": {
+                        "paragraph": "1",
+                        "sentences": [
+                            "1"
+                        ]
+                    }
+                }
+            ]
+        },
+        {
+            "source": "beurkg-40a",
+            "element_path": [
+                2,
+                "elements",
+                0
+            ],
+            "references": [
+                {
+                    "text": "§ 39a Absatz 3",
+                    "start": 123,
+                    "end": 137,
+                    "target": {
+                        "book": "beurkg",
+                        "law": "beurkg-39a"
+                    },
+                    "fragment": {
+                        "paragraph": "3"
+                    }
+                }
+            ]
+        },
+        {
+            "source": "beurkg-40a",
+            "element_path": [
+                3,
+                "elements",
+                0
+            ],
+            "references": [
+                {
+                    "text": "§ 10 Absatz 1, 2 und 3 Satz 1",
+                    "start": 0,
+                    "end": 29,
+                    "target": {
+                        "book": "beurkg",
+                        "law": "beurkg-00010"
+                    },
+                    "fragment": {
+                        "paragraph": "1",
+                        "sentences": [
+                            "1"
+                        ]
+                    }
+                },
+                {
+                    "text": "§ 40 Absatz 2 und 5",
+                    "start": 34,
+                    "end": 53,
+                    "target": {
+                        "book": "beurkg",
+                        "law": "beurkg-00040"
+                    },
+                    "fragment": {
+                        "paragraph": "2"
+                    }
+                },
+                {
+                    "text": "§ 16c",
+                    "start": 133,
+                    "end": 138,
+                    "target": {
+                        "book": "beurkg",
+                        "law": "beurkg-16c"
+                    },
+                    "fragment": null
+                }
+            ]
+        },
+        {
+            "source": "beurkg-00041",
+            "element_path": [
+                0
+            ],
+            "references": [
+                {
+                    "text": "§ 10 Absatz 1, 2 und 3 Satz 1",
+                    "start": 305,
+                    "end": 334,
+                    "target": {
+                        "book": "beurkg",
+                        "law": "beurkg-00010"
+                    },
+                    "fragment": {
+                        "paragraph": "1",
+                        "sentences": [
+                            "1"
+                        ]
+                    }
+                }
+            ]
+        },
+        {
+            "source": "beurkg-00042",
+            "element_path": [
+                3,
+                "elements",
+                0
+            ],
+            "references": [
+                {
+                    "text": "§ 39a Absatz 3 Satz 2",
+                    "start": 216,
+                    "end": 237,
+                    "target": {
+                        "book": "beurkg",
+                        "law": "beurkg-39a"
+                    },
+                    "fragment": {
+                        "paragraph": "3",
+                        "sentences": [
+                            "2"
+                        ]
+                    }
+                }
+            ]
+        },
+        {
+            "source": "beurkg-00043",
+            "element_path": [
+                0
+            ],
+            "references": [
+                {
+                    "text": "§ 42 Abs. 2",
+                    "start": 93,
+                    "end": 104,
+                    "target": {
+                        "book": "beurkg",
+                        "law": "beurkg-00042"
+                    },
+                    "fragment": {
+                        "paragraph": "2"
+                    }
+                }
+            ]
+        },
+        {
+            "source": "beurkg-00044",
+            "element_path": [
+                0
+            ],
+            "references": [
+                {
+                    "text": "§ 9 Abs. 1 Satz 2, 3",
+                    "start": 197,
+                    "end": 217,
+                    "target": {
+                        "book": "beurkg",
+                        "law": "beurkg-00009"
+                    },
+                    "fragment": {
+                        "paragraph": "1",
+                        "sentences": [
+                            "2",
+                            "3"
+                        ]
+                    }
+                }
+            ]
+        },
+        {
+            "source": "beurkg-44a",
+            "element_path": [
+                0,
+                "elements",
+                0
+            ],
+            "references": [
+                {
+                    "text": "§ 9 Abs. 1 Satz 2",
+                    "start": 341,
+                    "end": 358,
+                    "target": {
+                        "book": "beurkg",
+                        "law": "beurkg-00009"
+                    },
+                    "fragment": {
+                        "paragraph": "1",
+                        "sentences": [
+                            "2"
+                        ]
+                    }
+                }
+            ]
+        },
+        {
+            "source": "beurkg-44a",
+            "element_path": [
+                1,
+                "elements",
+                0
+            ],
+            "references": [
+                {
+                    "text": "§ 13a Absatz 4 Satz 1 und 2",
+                    "start": 920,
+                    "end": 947,
+                    "target": {
+                        "book": "beurkg",
+                        "law": "beurkg-13a"
+                    },
+                    "fragment": {
+                        "paragraph": "4",
+                        "sentences": [
+                            "1",
+                            "2"
+                        ]
+                    }
+                },
+                {
+                    "text": "§ 39a Absatz 2 Satz 1",
+                    "start": 952,
+                    "end": 973,
+                    "target": {
+                        "book": "beurkg",
+                        "law": "beurkg-39a"
+                    },
+                    "fragment": {
+                        "paragraph": "2",
+                        "sentences": [
+                            "1"
+                        ]
+                    }
+                }
+            ]
+        },
+        {
+            "source": "beurkg-44b",
+            "element_path": [
+                0,
+                "elements",
+                0
+            ],
+            "references": [
+                {
+                    "text": "§ 44a Absatz 2 Satz 3 bis 5",
+                    "start": 260,
+                    "end": 287,
+                    "target": {
+                        "book": "beurkg",
+                        "law": "beurkg-44a"
+                    },
+                    "fragment": {
+                        "paragraph": "2",
+                        "sentences": [
+                            "3",
+                            "5"
+                        ]
+                    }
+                }
+            ]
+        },
+        {
+            "source": "beurkg-00045",
+            "element_path": [
+                1,
+                "elements",
+                0
+            ],
+            "references": [
+                {
+                    "text": "§ 56",
+                    "start": 48,
+                    "end": 52,
+                    "target": {
+                        "book": "beurkg",
+                        "law": "beurkg-00056"
+                    },
+                    "fragment": null
+                }
+            ]
+        },
+        {
+            "source": "beurkg-00045",
+            "element_path": [
+                2,
+                "elements",
+                0
+            ],
+            "references": [
+                {
+                    "text": "§ 8 Absatz 2",
+                    "start": 9,
+                    "end": 21,
+                    "target": {
+                        "book": "beurkg",
+                        "law": "beurkg-00008"
+                    },
+                    "fragment": {
+                        "paragraph": "2"
+                    }
+                },
+                {
+                    "text": "§ 39a",
+                    "start": 52,
+                    "end": 57,
+                    "target": {
+                        "book": "beurkg",
+                        "law": "beurkg-39a"
+                    },
+                    "fragment": null
+                }
+            ]
+        },
+        {
+            "source": "beurkg-45b",
+            "element_path": [
+                0,
+                "elements",
+                0
+            ],
+            "references": [
+                {
+                    "text": "§ 8 Absatz 2",
+                    "start": 9,
+                    "end": 21,
+                    "target": {
+                        "book": "beurkg",
+                        "law": "beurkg-00008"
+                    },
+                    "fragment": {
+                        "paragraph": "2"
+                    }
+                }
+            ]
+        },
+        {
+            "source": "beurkg-45b",
+            "element_path": [
+                1,
+                "elements",
+                0
+            ],
+            "references": [
+                {
+                    "text": "§ 39a",
+                    "start": 9,
+                    "end": 14,
+                    "target": {
+                        "book": "beurkg",
+                        "law": "beurkg-39a"
+                    },
+                    "fragment": null
+                },
+                {
+                    "text": "§ 35 Absatz 4",
+                    "start": 197,
+                    "end": 210,
+                    "target": {
+                        "book": "beurkg",
+                        "law": "beurkg-00035"
+                    },
+                    "fragment": {
+                        "paragraph": "4"
+                    }
+                },
+                {
+                    "text": "§ 39a",
+                    "start": 540,
+                    "end": 545,
+                    "target": {
+                        "book": "beurkg",
+                        "law": "beurkg-39a"
+                    },
+                    "fragment": null
+                }
+            ]
+        },
+        {
+            "source": "beurkg-00046",
+            "element_path": [
+                1,
+                "elements",
+                0
+            ],
+            "references": [
+                {
+                    "text": "§ 56",
+                    "start": 112,
+                    "end": 116,
+                    "target": {
+                        "book": "beurkg",
+                        "law": "beurkg-00056"
+                    },
+                    "fragment": null
+                },
+                {
+                    "text": "§ 56 Absatz 1",
+                    "start": 493,
+                    "end": 506,
+                    "target": {
+                        "book": "beurkg",
+                        "law": "beurkg-00056"
+                    },
+                    "fragment": {
+                        "paragraph": "1"
+                    }
+                }
+            ]
+        },
+        {
+            "source": "beurkg-00049",
+            "element_path": [
+                1,
+                "elements",
+                0
+            ],
+            "references": [
+                {
+                    "text": "§ 39a Absatz 3 Satz 2",
+                    "start": 556,
+                    "end": 577,
+                    "target": {
+                        "book": "beurkg",
+                        "law": "beurkg-39a"
+                    },
+                    "fragment": {
+                        "paragraph": "3",
+                        "sentences": [
+                            "2"
+                        ]
+                    }
+                }
+            ]
+        },
+        {
+            "source": "beurkg-00049",
+            "element_path": [
+                2,
+                "elements",
+                0
+            ],
+            "references": [
+                {
+                    "text": "§ 42 Abs. 3",
+                    "start": 247,
+                    "end": 258,
+                    "target": {
+                        "book": "beurkg",
+                        "law": "beurkg-00042"
+                    },
+                    "fragment": {
+                        "paragraph": "3"
+                    }
+                },
+                {
+                    "text": "§ 42 Abs. 1, 2",
+                    "start": 422,
+                    "end": 436,
+                    "target": {
+                        "book": "beurkg",
+                        "law": "beurkg-00042"
+                    },
+                    "fragment": {
+                        "paragraph": "1"
+                    }
+                }
+            ]
+        },
+        {
+            "source": "beurkg-00049",
+            "element_path": [
+                4,
+                "elements",
+                0
+            ],
+            "references": [
+                {
+                    "text": "§ 42 Abs. 3",
+                    "start": 67,
+                    "end": 78,
+                    "target": {
+                        "book": "beurkg",
+                        "law": "beurkg-00042"
+                    },
+                    "fragment": {
+                        "paragraph": "3"
+                    }
+                }
+            ]
+        },
+        {
+            "source": "beurkg-00050",
+            "element_path": [
+                0,
+                "elements",
+                0
+            ],
+            "references": [
+                {
+                    "text": "§ 39",
+                    "start": 284,
+                    "end": 288,
+                    "target": {
+                        "book": "beurkg",
+                        "law": "beurkg-00039"
+                    },
+                    "fragment": null
+                }
+            ]
+        },
+        {
+            "source": "beurkg-00056",
+            "element_path": [
+                0,
+                "elements",
+                0
+            ],
+            "references": [
+                {
+                    "text": "§ 13a Absatz 4 Satz 1 und 2",
+                    "start": 747,
+                    "end": 774,
+                    "target": {
+                        "book": "beurkg",
+                        "law": "beurkg-13a"
+                    },
+                    "fragment": {
+                        "paragraph": "4",
+                        "sentences": [
+                            "1",
+                            "2"
+                        ]
+                    }
+                },
+                {
+                    "text": "§ 39a Absatz 2 Satz 1",
+                    "start": 779,
+                    "end": 800,
+                    "target": {
+                        "book": "beurkg",
+                        "law": "beurkg-39a"
+                    },
+                    "fragment": {
+                        "paragraph": "2",
+                        "sentences": [
+                            "1"
+                        ]
+                    }
+                }
+            ]
+        },
+        {
+            "source": "beurkg-00056",
+            "element_path": [
+                2,
+                "elements",
+                0
+            ],
+            "references": [
+                {
+                    "text": "§ 44a Absatz 2 Satz 5",
+                    "start": 126,
+                    "end": 147,
+                    "target": {
+                        "book": "beurkg",
+                        "law": "beurkg-44a"
+                    },
+                    "fragment": {
+                        "paragraph": "2",
+                        "sentences": [
+                            "5"
+                        ]
+                    }
+                },
+                {
+                    "text": "§ 44b Absatz 1 Satz 2",
+                    "start": 152,
+                    "end": 173,
+                    "target": {
+                        "book": "beurkg",
+                        "law": "beurkg-44b"
+                    },
+                    "fragment": {
+                        "paragraph": "1",
+                        "sentences": [
+                            "2"
+                        ]
+                    }
+                }
+            ]
+        },
+        {
+            "source": "beurkg-00058",
+            "element_path": [
+                2,
+                "elements",
+                0
+            ],
+            "references": [
+                {
+                    "text": "§ 51 Absatz 1 Satz 2",
+                    "start": 116,
+                    "end": 136,
+                    "target": {
+                        "book": "beurkg",
+                        "law": "beurkg-00051"
+                    },
+                    "fragment": {
+                        "paragraph": "1",
+                        "sentences": [
+                            "2"
+                        ]
+                    }
+                }
+            ]
+        },
+        {
+            "source": "beurkg-59a",
+            "element_path": [
+                0,
+                "elements",
+                0
+            ],
+            "references": [
+                {
+                    "text": "§ 23",
+                    "start": 83,
+                    "end": 87,
+                    "target": {
+                        "book": "beurkg",
+                        "law": "beurkg-00023"
+                    },
+                    "fragment": null
+                }
+            ]
+        },
+        {
+            "source": "beurkg-00060",
+            "element_path": [
+                2,
+                "elements",
+                0
+            ],
+            "references": [
+                {
+                    "text": "§ 57",
+                    "start": 354,
+                    "end": 358,
+                    "target": {
+                        "book": "beurkg",
+                        "law": "beurkg-00057"
+                    },
+                    "fragment": null
+                }
+            ]
+        },
+        {
+            "source": "beurkg-00060",
+            "element_path": [
+                4,
+                "elements",
+                0
+            ],
+            "references": [
+                {
+                    "text": "§ 15 Abs. 2",
+                    "start": 0,
+                    "end": 11,
+                    "target": {
+                        "book": "beurkg",
+                        "law": "beurkg-00015"
+                    },
+                    "fragment": {
+                        "paragraph": "2"
+                    }
+                }
+            ]
+        },
+        {
+            "source": "beurkg-00061",
+            "element_path": [
+                0,
+                "elements",
+                0
+            ],
+            "references": [
+                {
+                    "text": "§ 57",
+                    "start": 113,
+                    "end": 117,
+                    "target": {
+                        "book": "beurkg",
+                        "law": "beurkg-00057"
+                    },
+                    "fragment": null
+                }
+            ]
+        },
+        {
+            "source": "beurkg-00061",
+            "element_path": [
+                0,
+                "elements",
+                1,
+                "elements",
+                1,
+                "elements",
+                0
+            ],
+            "references": [
+                {
+                    "text": "§ 57",
+                    "start": 32,
+                    "end": 36,
+                    "target": {
+                        "book": "beurkg",
+                        "law": "beurkg-00057"
+                    },
+                    "fragment": null
+                }
+            ]
+        },
+        {
+            "source": "beurkg-00062",
+            "element_path": [
+                1,
+                "elements",
+                0
+            ],
+            "references": [
+                {
+                    "text": "§ 58 Absatz 2",
+                    "start": 85,
+                    "end": 98,
+                    "target": {
+                        "book": "beurkg",
+                        "law": "beurkg-00058"
+                    },
+                    "fragment": {
+                        "paragraph": "2"
+                    }
+                }
+            ]
+        },
+        {
+            "source": "beurkg-00066",
+            "element_path": [
+                0,
+                "elements",
+                1,
+                "elements",
+                5,
+                "elements",
+                0
+            ],
+            "references": [
+                {
+                    "text": "§ 2 Abs. 2",
+                    "start": 106,
+                    "end": 116,
+                    "target": {
+                        "book": "beurkg",
+                        "law": "beurkg-00002"
+                    },
+                    "fragment": {
+                        "paragraph": "2"
+                    }
+                }
+            ]
+        },
+        {
+            "source": "beurkg-00066",
+            "element_path": [
+                2,
+                "elements",
+                1,
+                "elements",
+                0,
+                "elements",
+                0
+            ],
+            "references": [
+                {
+                    "text": "§ 20",
+                    "start": 60,
+                    "end": 64,
+                    "target": {
+                        "book": "beurkg",
+                        "law": "beurkg-00020"
+                    },
+                    "fragment": null
+                }
+            ]
+        },
+        {
+            "source": "beurkg-00067",
+            "element_path": [
+                0,
+                "elements",
+                1,
+                "elements",
+                2,
+                "elements",
+                0
+            ],
+            "references": [
+                {
+                    "text": "§ 1615l des Bürgerlichen Gesetzbuchs",
+                    "start": 60,
+                    "end": 96,
+                    "target": {
+                        "book": "bgb",
+                        "law": "bgb-1615l"
+                    },
+                    "fragment": null
+                }
+            ]
+        },
+        {
+            "source": "beurkg-00067",
+            "element_path": [
+                1,
+                "elements",
+                0
+            ],
+            "references": [
+                {
+                    "text": "§ 174 Satz 2 und 3 der Zivilprozeßordnung",
+                    "start": 215,
+                    "end": 256,
+                    "target": {
+                        "book": "zpo",
+                        "law": "zpo-00174"
+                    },
+                    "fragment": {
+                        "sentences": [
+                            "2",
+                            "3"
+                        ]
+                    }
+                }
+            ]
+        },
+        {
+            "source": "beurkg-00073",
+            "element_path": [
+                2,
+                "elements",
+                0
+            ],
+            "references": [
+                {
+                    "text": "§ 2256 Abs. 1, 2 des Bürgerlichen Gesetzbuchs",
+                    "start": 0,
+                    "end": 45,
+                    "target": {
+                        "book": "bgb",
+                        "law": "bgb-02256"
+                    },
+                    "fragment": {
+                        "paragraph": "1"
+                    }
+                }
+            ]
+        },
+        {
+            "source": "beurkg-00075",
+            "element_path": [
+                0,
+                "elements",
+                0
+            ],
+            "references": [
+                {
+                    "text": "§ 49 Absatz 4",
+                    "start": 154,
+                    "end": 167,
+                    "target": {
+                        "book": "beurkg",
+                        "law": "beurkg-00049"
+                    },
+                    "fragment": {
+                        "paragraph": "4"
+                    }
+                }
+            ]
+        },
+        {
+            "source": "beurkg-00075",
+            "element_path": [
+                2,
+                "elements",
+                0
+            ],
+            "references": [
+                {
+                    "text": "§ 59a",
+                    "start": 86,
+                    "end": 91,
+                    "target": {
+                        "book": "beurkg",
+                        "law": "beurkg-59a"
+                    },
+                    "fragment": null
+                }
+            ]
+        },
+        {
+            "source": "beurkg-00075",
+            "element_path": [
+                4,
+                "elements",
+                0
+            ],
+            "references": [
+                {
+                    "text": "§ 55 Absatz 2",
+                    "start": 112,
+                    "end": 125,
+                    "target": {
+                        "book": "beurkg",
+                        "law": "beurkg-00055"
+                    },
+                    "fragment": {
+                        "paragraph": "2"
+                    }
+                },
+                {
+                    "text": "§ 55 Absatz 3",
+                    "start": 179,
+                    "end": 192,
+                    "target": {
+                        "book": "beurkg",
+                        "law": "beurkg-00055"
+                    },
+                    "fragment": {
+                        "paragraph": "3"
+                    }
+                },
+                {
+                    "text": "§ 56",
+                    "start": 199,
+                    "end": 203,
+                    "target": {
+                        "book": "beurkg",
+                        "law": "beurkg-00056"
+                    },
+                    "fragment": null
+                }
+            ]
+        },
+        {
+            "source": "beurkg-schlu-formel",
+            "element_path": [
+                0
+            ],
+            "references": [
+                {
+                    "text": "Artikel 138 des Grundgesetzes",
+                    "start": 63,
+                    "end": 92,
+                    "target": {
+                        "book": "gg",
+                        "law": "gg-00138"
+                    },
+                    "fragment": null
+                }
+            ]
+        }
+    ]
+}

@@ -3,6 +3,7 @@
 
 	const searchInput = document.getElementById("global-search");
 	const resultsSection = document.getElementById("search-results");
+	const statsSection = document.getElementById("lander-stats");
 	const resultsList = document.getElementById("results-list");
 	const resultsCount = document.getElementById("results-count");
 	const loadMoreButton = document.getElementById("load-more");
@@ -152,10 +153,12 @@
 
 		if (!query) {
 			resultsSection.hidden = true;
+			statsSection.hidden = false;
 			return;
 		}
 
 		resultsSection.hidden = false;
+		statsSection.hidden = true;
 
 		debounceTimeout = setTimeout(() => {
 			search(query, 1);

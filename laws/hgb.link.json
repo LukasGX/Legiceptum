@@ -1119,6 +1119,16 @@
             ],
             "references": [
                 {
+                    "text": "§ 40a des Beurkundungsgesetzes",
+                    "start": 176,
+                    "end": 206,
+                    "target": {
+                        "book": "beurkg",
+                        "law": "beurkg-40a"
+                    },
+                    "fragment": null
+                },
+                {
                     "text": "§ 21 Absatz 3",
                     "start": 353,
                     "end": 366,
@@ -1129,6 +1139,26 @@
                     "fragment": {
                         "paragraph": "3"
                     }
+                }
+            ]
+        },
+        {
+            "source": "hgb-00012",
+            "element_path": [
+                1,
+                "elements",
+                0
+            ],
+            "references": [
+                {
+                    "text": "§ 39a des Beurkundungsgesetzes",
+                    "start": 424,
+                    "end": 454,
+                    "target": {
+                        "book": "beurkg",
+                        "law": "beurkg-39a"
+                    },
+                    "fragment": null
                 }
             ]
         },

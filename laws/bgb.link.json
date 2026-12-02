@@ -234,6 +234,26 @@
             ]
         },
         {
+            "source": "bgb-00077",
+            "element_path": [
+                1,
+                "elements",
+                0
+            ],
+            "references": [
+                {
+                    "text": "§ 40a des Beurkundungsgesetzes",
+                    "start": 62,
+                    "end": 92,
+                    "target": {
+                        "book": "beurkg",
+                        "law": "beurkg-40a"
+                    },
+                    "fragment": null
+                }
+            ]
+        },
+        {
             "source": "bgb-00078",
             "element_path": [
                 0,
@@ -33057,12 +33077,12 @@
             ],
             "references": [
                 {
-                    "text": "§ 27",
+                    "text": "§ 27 des Beurkundungsgesetzes",
                     "start": 233,
-                    "end": 237,
+                    "end": 262,
                     "target": {
-                        "book": "bgb",
-                        "law": "bgb-00027"
+                        "book": "beurkg",
+                        "law": "beurkg-00027"
                     },
                     "fragment": null
                 },

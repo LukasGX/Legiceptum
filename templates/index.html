@@ -79,6 +79,26 @@
 					</div>
 				</section>
 
+				<section
+					class="lander-stats"
+					id="lander-stats"
+					aria-label="Bestand">
+					<div class="lander-stat">
+						<strong
+							>{{ "{:,}".format(book_count).replace(",", ".")
+							}}</strong
+						>
+						<span>Gesetzbücher</span>
+					</div>
+					<div class="lander-stat">
+						<strong
+							>{{ "{:,}".format(law_count).replace(",", ".")
+							}}</strong
+						>
+						<span>Paragraphen</span>
+					</div>
+				</section>
+
 				<section class="search-results" id="search-results" hidden>
 					<div class="results-header">
 						<h2>Suchergebnisse</h2>

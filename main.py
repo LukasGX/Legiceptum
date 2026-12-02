@@ -325,13 +325,17 @@ async def handle_unexpected_error(request: Request, exc: Exception):
 
 @app.get("/")
 async def index(request: Request):
+    books = all_books()
+
     return templates.TemplateResponse(
         request=request,
         name="index.html",
         context={
             "user": get_user(request),
-            "laws": all_books(),
-            "active_book": "home"
+            "laws": books,
+            "active_book": "home",
+            "book_count": len(books),
+            "law_count": sum(len(book["laws"]) for book in books)
         }
     )
 

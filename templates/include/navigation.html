@@ -40,7 +40,8 @@
 
 <div class="spacer"></div>
 
-{% for law in laws %}
+{# Sorted alphabetically by the visible abbreviation (case-insensitive) #}
+{% for law in laws | sort(attribute="abbr") %}
 <button
 	class="law-book {% if law.id == active_book %}active{% endif %}"
 	data-id="{{ law.id }}"

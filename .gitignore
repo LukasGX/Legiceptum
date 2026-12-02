@@ -12,3 +12,5 @@ output/
 CLAUDE.md
 .claude
 SECURITY_FIXES.md
+fontawesome-*/
+fonts/

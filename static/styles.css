@@ -1,3 +1,62 @@
+/* Self-hosted fonts (licenses: see the OFL.txt next to each font) */
+@font-face {
+	font-family: "Cantarell";
+	font-style: normal;
+	font-weight: 400;
+	font-display: swap;
+	src: url("fonts/Cantarell/Cantarell-Regular.ttf") format("truetype");
+}
+
+@font-face {
+	font-family: "Cantarell";
+	font-style: italic;
+	font-weight: 400;
+	font-display: swap;
+	src: url("fonts/Cantarell/Cantarell-Italic.ttf") format("truetype");
+}
+
+@font-face {
+	font-family: "Cantarell";
+	font-style: normal;
+	font-weight: 700;
+	font-display: swap;
+	src: url("fonts/Cantarell/Cantarell-Bold.ttf") format("truetype");
+}
+
+@font-face {
+	font-family: "Cantarell";
+	font-style: italic;
+	font-weight: 700;
+	font-display: swap;
+	src: url("fonts/Cantarell/Cantarell-BoldItalic.ttf") format("truetype");
+}
+
+@font-face {
+	font-family: "Figtree";
+	font-style: normal;
+	font-weight: 300 900;
+	font-display: swap;
+	src: url("fonts/Figtree/Figtree-latin-ext.woff2") format("woff2");
+	unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+@font-face {
+	font-family: "Figtree";
+	font-style: normal;
+	font-weight: 300 900;
+	font-display: swap;
+	src: url("fonts/Figtree/Figtree-latin.woff2") format("woff2");
+	unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+	font-family: "Black Ops One";
+	font-style: normal;
+	font-weight: 400;
+	font-display: swap;
+	src: url("fonts/Black_Ops_One/BlackOpsOne-Regular.ttf") format("truetype");
+}
+
 :root {
 	--primary-color: #ffde71;
 	--primary-dark: #e9bd45;
@@ -11,8 +70,14 @@
 	--text-muted: #81765f;
 	--border: #e9dfc8;
 
-	--radius: 10px;
-	--shadow: 0 2px 8px rgba(70, 52, 12, 0.06);
+	--radius: 14px;
+	--radius-sm: 10px;
+	--shadow: 0 1px 2px rgba(70, 52, 12, 0.05), 0 4px 14px rgba(70, 52, 12, 0.06);
+	--shadow-lifted: 0 2px 4px rgba(70, 52, 12, 0.05), 0 10px 28px rgba(70, 52, 12, 0.1);
+	--shadow-overlay: 0 4px 12px rgba(70, 52, 12, 0.08), 0 24px 56px rgba(70, 52, 12, 0.2);
+	--ring: rgba(233, 189, 69, 0.35);
+	--primary-gradient: linear-gradient(180deg, #ffe48d 0%, #ffde71 100%);
+	--ease: cubic-bezier(0.2, 0.7, 0.2, 1);
 
 	--brand-text: #5d481b;
 	--on-primary: #40300a;
@@ -43,7 +108,11 @@
 	--text-muted: #a89c80;
 	--border: #3d3322;
 
-	--shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
+	--shadow: 0 1px 2px rgba(0, 0, 0, 0.3), 0 4px 14px rgba(0, 0, 0, 0.3);
+	--shadow-lifted: 0 2px 4px rgba(0, 0, 0, 0.3), 0 10px 28px rgba(0, 0, 0, 0.4);
+	--shadow-overlay: 0 4px 12px rgba(0, 0, 0, 0.3), 0 24px 56px rgba(0, 0, 0, 0.55);
+	--ring: rgba(233, 189, 69, 0.3);
+	--primary-gradient: linear-gradient(180deg, #ffe48d 0%, #f3cd5c 100%);
 
 	--brand-text: #f0d98a;
 	--link: #e9bd45;
@@ -72,7 +141,11 @@
 		--text-muted: #a89c80;
 		--border: #3d3322;
 
-		--shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
+		--shadow: 0 1px 2px rgba(0, 0, 0, 0.3), 0 4px 14px rgba(0, 0, 0, 0.3);
+	--shadow-lifted: 0 2px 4px rgba(0, 0, 0, 0.3), 0 10px 28px rgba(0, 0, 0, 0.4);
+	--shadow-overlay: 0 4px 12px rgba(0, 0, 0, 0.3), 0 24px 56px rgba(0, 0, 0, 0.55);
+	--ring: rgba(233, 189, 69, 0.3);
+	--primary-gradient: linear-gradient(180deg, #ffe48d 0%, #f3cd5c 100%);
 
 		--brand-text: #f0d98a;
 		--link: #e9bd45;
@@ -104,7 +177,7 @@
 }
 
 * {
-	font-family: "Cantarell", sans-serif;
+	font-family: "Figtree", "Cantarell", sans-serif;
 	box-sizing: border-box;
 }
 
@@ -122,6 +195,17 @@ body {
 	display: flex;
 	flex-direction: column;
 	background: var(--bg);
+	font-size: 1rem;
+	line-height: 1.5;
+	-webkit-font-smoothing: antialiased;
+	text-rendering: optimizeLegibility;
+}
+
+h1,
+h2,
+h3 {
+	letter-spacing: -0.015em;
+	text-wrap: balance;
 }
 
 /* Header */
@@ -132,6 +216,7 @@ body {
 	padding: 0.8rem 1.5rem;
 	flex-shrink: 0;
 	border-bottom: 1px solid var(--border);
+	box-shadow: 0 1px 0 rgba(255, 255, 255, 0.4);
 	z-index: 2;
 }
 
@@ -139,6 +224,7 @@ body {
 	font-family: "Black Ops One", system-ui;
 	font-size: 1.8rem;
 	font-weight: normal;
+	letter-spacing: 0.01em;
 	margin: 0;
 	color: var(--brand-text);
 }
@@ -166,7 +252,7 @@ aside.nav h2 {
 	margin: 0;
 	margin-bottom: 0.5rem;
 
-	font-size: 0.75rem;
+	font-size: 0.8rem;
 	font-weight: 700;
 	text-transform: uppercase;
 	letter-spacing: 0.08em;
@@ -174,9 +260,9 @@ aside.nav h2 {
 }
 
 aside.nav .spacer {
-	border-bottom: 1px solid var(--primary-dark);
-	margin: 0.4rem auto;
-	width: 90%;
+	border-bottom: 1px solid var(--border);
+	margin: 0.6rem auto;
+	width: 86%;
 }
 
 /* Main content */
@@ -213,14 +299,15 @@ aside.nav .spacer {
 
 	padding: 0.7rem 0.9rem;
 	border: none;
-	border-radius: var(--radius);
+	border-radius: var(--radius-sm);
 	font-size: 0.95rem;
 	font-weight: 500;
 	background: transparent;
 	cursor: pointer;
 	transition:
-		background 0.15s ease,
-		color 0.15s ease;
+		background 0.2s var(--ease),
+		box-shadow 0.2s var(--ease),
+		color 0.2s var(--ease);
 }
 
 .law-book:hover {
@@ -228,9 +315,10 @@ aside.nav .spacer {
 }
 
 .law-book.active {
-	background: var(--primary-color);
+	background: var(--primary-gradient);
 	color: var(--on-primary);
 	font-weight: 700;
+	box-shadow: 0 1px 2px rgba(70, 52, 12, 0.15), inset 0 1px 0 rgba(255, 255, 255, 0.5);
 }
 
 .law-book i {
@@ -289,13 +377,15 @@ aside.nav .spacer {
 	flex-shrink: 0;
 	background: var(--bg);
 	color: var(--accent-text);
-	border-radius: 14px;
+	border-radius: 18px;
+	box-shadow: inset 0 0 0 1px var(--border);
 	font-size: 1.7rem;
 }
 
 .law-title h1 {
 	margin: 0;
-	font-size: 2rem;
+	font-size: 2.1rem;
+	line-height: 1.2;
 	font-weight: 700;
 	color: var(--text);
 }
@@ -339,7 +429,7 @@ aside.nav .spacer {
 	width: 100%;
 	padding: 0.85rem 1rem;
 	border: 1px solid var(--border);
-	border-radius: 9px;
+	border-radius: var(--radius-sm);
 	background: var(--surface);
 	color: var(--text);
 	font: inherit;
@@ -351,7 +441,7 @@ aside.nav .spacer {
 
 .law-notes textarea:focus {
 	border-color: var(--primary-dark);
-	box-shadow: 0 0 0 3px rgba(233, 189, 69, 0.2);
+	box-shadow: 0 0 0 4px var(--ring);
 }
 
 .law-notes textarea::placeholder {
@@ -361,7 +451,7 @@ aside.nav .spacer {
 
 .law-notes details {
 	padding: 0.7rem 1.2rem;
-	border-radius: 8px;
+	border-radius: var(--radius-sm);
 	background-color: var(--bg);
 }
 
@@ -377,7 +467,7 @@ aside.nav .spacer {
 	display: none;
 	padding: 1rem;
 	border: 1px solid var(--border);
-	border-radius: 8px;
+	border-radius: var(--radius-sm);
 	margin-bottom: 2rem;
 }
 
@@ -494,13 +584,17 @@ aside.nav .spacer {
 	text-decoration: none;
 	cursor: pointer;
 	transition:
-		background 0.15s,
-		border-color 0.15s;
+		background 0.2s var(--ease),
+		border-color 0.2s var(--ease),
+		box-shadow 0.2s var(--ease),
+		transform 0.2s var(--ease);
 }
 
 .paragraph:hover {
 	background: var(--surface-hover);
 	border-color: var(--primary-dark);
+	box-shadow: var(--shadow);
+	transform: translateY(-1px);
 }
 
 .paragraph-title {
@@ -615,6 +709,7 @@ aside.nav .spacer {
 /* Law search */
 .law-search {
 	display: flex;
+	box-shadow: var(--shadow);
 	align-items: center;
 	gap: 0.75rem;
 	max-width: 600px;
@@ -630,6 +725,7 @@ aside.nav .spacer {
 
 .law-search:focus-within {
 	border-color: var(--primary-dark);
+	box-shadow: 0 0 0 4px var(--ring);
 }
 
 .law-search > i {
@@ -718,8 +814,8 @@ main > div::-webkit-scrollbar-thumb {
 	padding: 2.25rem;
 	background: var(--surface);
 	border: 1px solid var(--border);
-	border-radius: 16px;
-	box-shadow: 0 8px 30px rgba(70, 52, 12, 0.07);
+	border-radius: 20px;
+	box-shadow: var(--shadow-lifted);
 }
 
 .auth-icon {
@@ -767,7 +863,7 @@ main > div::-webkit-scrollbar-thumb {
 	width: 100%;
 	padding: 0.85rem 1rem;
 	border: 1px solid var(--border);
-	border-radius: 9px;
+	border-radius: var(--radius-sm);
 	background: var(--surface);
 	color: var(--text);
 	font: inherit;
@@ -779,7 +875,7 @@ main > div::-webkit-scrollbar-thumb {
 
 .form-field input:focus {
 	border-color: var(--primary-dark);
-	box-shadow: 0 0 0 3px rgba(233, 189, 69, 0.2);
+	box-shadow: 0 0 0 4px var(--ring);
 }
 
 .form-field input::placeholder {
@@ -791,8 +887,9 @@ main > div::-webkit-scrollbar-thumb {
 	margin-top: 0.5rem;
 	padding: 0.9rem;
 	border: none;
-	border-radius: 9px;
-	background: var(--primary-color);
+	border-radius: var(--radius-sm);
+	background: var(--primary-gradient);
+	box-shadow: 0 1px 2px rgba(70, 52, 12, 0.15), inset 0 1px 0 rgba(255, 255, 255, 0.5);
 	color: var(--on-primary);
 	font: inherit;
 	font-weight: 700;
@@ -833,7 +930,7 @@ main > div::-webkit-scrollbar-thumb {
 	margin: 0;
 	padding: 0.85rem 1rem;
 	border: 1px solid var(--danger-border);
-	border-radius: 9px;
+	border-radius: var(--radius-sm);
 	background: var(--danger-bg);
 	color: var(--danger-text-strong);
 	font-size: 0.9rem;
@@ -858,7 +955,7 @@ main > div::-webkit-scrollbar-thumb {
 	padding: 2rem;
 	background: var(--surface);
 	border: 1px solid var(--border);
-	border-radius: 16px;
+	border-radius: 20px;
 	box-shadow: var(--shadow);
 }
 
@@ -934,7 +1031,7 @@ main > div::-webkit-scrollbar-thumb {
 	gap: 0.6rem;
 	padding: 0.85rem 1.2rem;
 	border: none;
-	border-radius: 9px;
+	border-radius: var(--radius-sm);
 	font: inherit;
 	font-weight: 600;
 	text-decoration: none;
@@ -949,7 +1046,8 @@ main > div::-webkit-scrollbar-thumb {
 }
 
 .account-button-primary {
-	background: var(--primary-color);
+	background: var(--primary-gradient);
+	box-shadow: 0 1px 2px rgba(70, 52, 12, 0.15), inset 0 1px 0 rgba(255, 255, 255, 0.5);
 	color: var(--on-primary);
 }
 
@@ -959,6 +1057,7 @@ main > div::-webkit-scrollbar-thumb {
 
 .account-button-secondary {
 	background: var(--bg);
+	box-shadow: inset 0 0 0 1px var(--border);
 	color: var(--text);
 }
 
@@ -1046,6 +1145,7 @@ main > div::-webkit-scrollbar-thumb {
 .bookmark-item:hover {
 	background: var(--surface-hover);
 	border-color: var(--primary-dark);
+	box-shadow: var(--shadow);
 	transform: translateY(-1px);
 }
 
@@ -1055,7 +1155,7 @@ main > div::-webkit-scrollbar-thumb {
 	width: 2.6rem;
 	height: 2.6rem;
 	flex-shrink: 0;
-	border-radius: 9px;
+	border-radius: var(--radius-sm);
 	background: var(--bg);
 	color: var(--text);
 	font-size: 1.05rem;
@@ -1143,6 +1243,7 @@ main > div::-webkit-scrollbar-thumb {
 /* Search input */
 
 .search-input-group {
+	box-shadow: var(--shadow);
 	display: flex;
 	align-items: center;
 	gap: 0.5rem;
@@ -1157,7 +1258,7 @@ main > div::-webkit-scrollbar-thumb {
 
 .search-input-group:focus-within {
 	border-color: var(--primary-dark);
-	box-shadow: 0 0 0 3px rgb(248 209 82 / 20%);
+	box-shadow: 0 0 0 4px var(--ring);
 }
 
 .search-input-group input {
@@ -1185,11 +1286,12 @@ main > div::-webkit-scrollbar-thumb {
 	height: 44px;
 	flex-shrink: 0;
 	border: none;
-	border-radius: calc(var(--radius) - 3px);
+	border-radius: var(--radius-sm);
 	background: var(--primary-color);
 	color: var(--on-primary);
 	cursor: pointer;
 	font-size: 1rem;
+	box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.5);
 	transition: background 0.15s;
 }
 
@@ -1279,6 +1381,7 @@ main > div::-webkit-scrollbar-thumb {
 .search-result:hover {
 	background: var(--surface-hover);
 	border-color: var(--primary-dark);
+	box-shadow: var(--shadow);
 }
 
 .search-result-description {
@@ -1344,7 +1447,7 @@ main > div::-webkit-scrollbar-thumb {
 		z-index: 15;
 		background: var(--bg-dark);
 		border: 1px solid var(--border);
-		box-shadow: var(--shadow);
+		box-shadow: var(--shadow-overlay);
 	}
 
 	aside.nav.open {
@@ -1447,7 +1550,7 @@ main > div::-webkit-scrollbar-thumb {
 	background: var(--surface);
 	border: 1px solid var(--border);
 	border-radius: var(--radius);
-	box-shadow: 0 8px 24px rgba(70, 52, 12, 0.15);
+	box-shadow: var(--shadow-overlay);
 }
 
 .collection-popover[hidden] {
@@ -1511,7 +1614,7 @@ main > div::-webkit-scrollbar-thumb {
 	padding: 0.5rem;
 	background: var(--bg);
 	border: 1px dashed var(--border);
-	border-radius: 8px;
+	border-radius: var(--radius-sm);
 	color: var(--text);
 	font-size: 0.9rem;
 	cursor: pointer;
@@ -1552,7 +1655,7 @@ main > div::-webkit-scrollbar-thumb {
 }
 
 .collection-chip.active {
-	background: var(--primary-color);
+	background: var(--primary-gradient);
 	border-color: var(--primary-dark);
 	color: var(--on-primary);
 	font-weight: 600;
@@ -1580,7 +1683,7 @@ main > div::-webkit-scrollbar-thumb {
 	padding: 0.4rem 0.8rem;
 	background: var(--surface);
 	border: 1px solid var(--border);
-	border-radius: 8px;
+	border-radius: var(--radius-sm);
 	color: var(--text);
 	font-size: 0.85rem;
 	cursor: pointer;
@@ -1602,16 +1705,18 @@ main > div::-webkit-scrollbar-thumb {
 	display: grid;
 	place-items: center;
 	padding: 1rem;
-	background: rgba(48, 43, 32, 0.45);
+	background: rgba(48, 43, 32, 0.4);
+	-webkit-backdrop-filter: blur(6px);
+	backdrop-filter: blur(6px);
 }
 
 .modal {
 	width: min(26rem, 100%);
-	padding: 1.4rem;
+	padding: 1.6rem;
 	background: var(--surface);
 	border: 1px solid var(--border);
 	border-radius: var(--radius);
-	box-shadow: 0 16px 48px rgba(70, 52, 12, 0.25);
+	box-shadow: var(--shadow-overlay);
 }
 
 .modal h2 {
@@ -1632,7 +1737,7 @@ main > div::-webkit-scrollbar-thumb {
 	padding: 0.6rem 0.75rem;
 	background: var(--bg);
 	border: 1px solid var(--border);
-	border-radius: 8px;
+	border-radius: var(--radius-sm);
 	color: var(--text);
 	font-size: 1rem;
 }
@@ -1658,9 +1763,9 @@ main > div::-webkit-scrollbar-thumb {
 }
 
 .modal-actions button {
-	padding: 0.55rem 1.1rem;
+	padding: 0.6rem 1.2rem;
 	border: 1px solid var(--border);
-	border-radius: 8px;
+	border-radius: var(--radius-sm);
 	background: var(--surface);
 	color: var(--text);
 	font-size: 0.95rem;
@@ -1668,7 +1773,7 @@ main > div::-webkit-scrollbar-thumb {
 }
 
 .modal-actions .modal-confirm {
-	background: var(--primary-color);
+	background: var(--primary-gradient);
 	border-color: var(--primary-dark);
 	color: var(--on-primary);
 	font-weight: 600;
@@ -1710,7 +1815,7 @@ main > div::-webkit-scrollbar-thumb {
 	background: var(--surface);
 	border: 1px solid var(--border);
 	border-radius: var(--radius);
-	box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+	box-shadow: var(--shadow-overlay);
 }
 
 .settings-popover[hidden] {
@@ -1758,7 +1863,7 @@ main > div::-webkit-scrollbar-thumb {
 	place-items: center;
 	height: 2.6rem;
 	border: 1px solid var(--border);
-	border-radius: 8px;
+	border-radius: var(--radius-sm);
 	background: var(--bg);
 	cursor: pointer;
 }
@@ -1922,4 +2027,34 @@ main > div::-webkit-scrollbar-thumb {
 
 .error-actions .account-button[hidden] {
 	display: none;
+}
+
+/* Keyboard focus: one consistent ring for every interactive element */
+a:focus-visible,
+button:focus-visible,
+summary:focus-visible,
+[tabindex]:focus-visible {
+	outline: 2px solid var(--primary-dark);
+	outline-offset: 2px;
+}
+
+/* Text selection in the brand color */
+::selection {
+	background: var(--primary-color);
+	color: var(--on-primary);
+}
+
+/* Respect the reduced-motion preference */
+@media (prefers-reduced-motion: reduce) {
+	*,
+	*::before,
+	*::after {
+		transition-duration: 0.01ms !important;
+		animation-duration: 0.01ms !important;
+	}
+
+	.paragraph:hover,
+	.bookmark-item:hover {
+		transform: none;
+	}
 }
